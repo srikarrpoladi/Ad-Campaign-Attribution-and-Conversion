@@ -2,8 +2,8 @@ import pandas as pd
 import os
 
 # --- File paths ---
-raw_file = "/Users/srikarpoladi/Downloads/Ad Campaign Attribution/data/raw/pcb_dataset_final.tsv"
-clean_file = "/Users/srikarpoladi/Downloads/Ad Campaign Attribution/data/processed/criteo_cleaned.csv"
+raw_file = "/Ad Campaign Attribution/data/raw/pcb_dataset_final.tsv"
+clean_file = "/Ad Campaign Attribution/data/processed/criteo_cleaned.csv"
 
 # --- Ensure processed folder exists ---
 os.makedirs("data/processed", exist_ok=True)

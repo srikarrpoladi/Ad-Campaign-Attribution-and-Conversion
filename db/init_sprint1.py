@@ -6,7 +6,7 @@ import os
 # --------------------------
 # File paths
 # --------------------------
-CLEAN_FILE = "/Users/srikarpoladi/Downloads/Ad Campaign Attribution/data/processed/criteo_cleaned.csv"
+CLEAN_FILE = "/Downloads/Ad Campaign Attribution/data/processed/criteo_cleaned.csv"
 DB_FILE = "data/criteo.db"
 
 # Ensure data folder exists
