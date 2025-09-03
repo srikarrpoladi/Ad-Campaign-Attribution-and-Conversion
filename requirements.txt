@@ -1,0 +1,9 @@
+pandas
+sqlalchemy
+psycopg2-binary  # Only if using PostgreSQL
+pandas 
+matplotlib 
+seaborn 
+jupyter
+statsmodels
+xgboost
